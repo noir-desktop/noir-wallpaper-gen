@@ -5,7 +5,8 @@
       "release-type": "python",
       "changelog-path": "CHANGELOG.md",
       "bump-minor-pre-major": true,
-      "include-v-in-tag": true
+      "include-v-in-tag": true,
+      "include-component-in-tag": false
     }
   },
   "bootstrap-sha": "16d0433a694ed07167f94a72d7cbd3adb34144d8"
